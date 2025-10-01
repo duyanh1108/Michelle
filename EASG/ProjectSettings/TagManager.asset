@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Interactable
+  - Wall
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - player
+  - Water
+  - UI
+  - tilemap
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 2243378251
+    locked: 0
+  - name: Walkinfront
+    uniqueID: 276068827
+    locked: 0
+  - name: Collision
+    uniqueID: 4056827817
+    locked: 0
+  - name: Player
+    uniqueID: 2057997615
+    locked: 0
+  - name: WalkBehind
+    uniqueID: 4249914147
+    locked: 0
+  - name: Decor
+    uniqueID: 3447267217
+    locked: 0
+  m_RenderingLayers:
+  - Default
